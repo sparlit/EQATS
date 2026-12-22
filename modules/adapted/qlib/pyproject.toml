@@ -32,9 +32,9 @@ dependencies = [
   # qlib has updated the fillna method in PR 1987 and limited the minimum version of pandas.
   "pandas>=1.1",
   # Qlib's filesystem tracking backend is disabled by default in MLflow 3.13.
-  "mlflow<3.18",
+  "mlflow<3.19",
   # filelock 3.30 rejects forks while another thread changes lock descriptor ownership.
-  "filelock>=3.16.0,<3.30",
+  "filelock>=3.16.0,<4.2",
   "redis",
   "dill",
   "fire",
